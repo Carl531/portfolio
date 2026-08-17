@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carl Jeff Falcon Balderas — Automation Architect</title>
+<meta name="description" content="GHL automation architect, AI agent developer, and CRM systems engineer building the workflows that connect GoHighLevel, QuickBooks Online, DisputeFox, and AI.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Carl Jeff Falcon Balderas — Automation Architect">
+<meta property="og:description" content="GHL automation architect, AI agent developer, and CRM systems engineer building the workflows that connect GoHighLevel, QuickBooks Online, DisputeFox, and AI.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Carl Jeff Falcon Balderas — Automation Architect">
+<meta name="twitter:description" content="GHL automation architect, AI agent developer, and CRM systems engineer building the workflows that connect GoHighLevel, QuickBooks Online, DisputeFox, and AI.">
+<meta name="twitter:image" content="og-image.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230D1721'/%3E%3Ctext x='50' y='69' font-size='54' font-family='Georgia,serif' fill='%23E3A94B' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --bg:#0D1721;
+    --surface:#1B2A38;
+    --surface-2:#22323F;
+    --border:rgba(255,255,255,0.08);
+    --border-strong:rgba(255,255,255,0.16);
+    --text:#EDEFF2;
+    --text-soft:rgba(237,239,242,0.64);
+    --text-mute:rgba(237,239,242,0.38);
+    --gold:#E3A94B;
+    --gold-soft:rgba(227,169,75,0.14);
+    --rust:#C1592F;
+    --rust-soft:rgba(193,89,47,0.16);
+    --wing:#6E8CA6;
+    --wing-light:#9BB2C4;
+    --wing-soft:rgba(110,140,166,0.35);
+    --wing-faint:rgba(110,140,166,0.14);
+    --font-display:'Space Grotesk', sans-serif;
+    --font-body:'IBM Plex Sans', sans-serif;
+    --font-mono:'JetBrains Mono', monospace;
+    --ease:cubic-bezier(.16,.84,.44,1);
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--bg); color:var(--text); font-family:var(--font-body);
+    line-height:1.65; -webkit-font-smoothing:antialiased; overflow-x:hidden; position:relative;
+  }
+  img,svg{ display:block; max-width:100%; }
+  a{ color:inherit; }
+  ::selection{ background:var(--gold); color:var(--bg); }
+  h1,h2,h3{ font-family:var(--font-display); margin:0; color:var(--text); }
+  p{ margin:0; }
+  ul{ margin:0; padding:0; list-style:none; }
+  button{ font-family:inherit; }
+  :focus-visible{ outline:2px solid var(--gold); outline-offset:3px; }
+
+  .starfield{ position:fixed; inset:0; width:100%; height:100%; z-index:0; pointer-events:none; }
+  .starfield svg{ width:100%; height:100%; }
+  .site-header, main, .site-footer{ position:relative; z-index:1; }
+
+  .container{ max-width:1120px; margin:0 auto; padding:0 28px; }
+  .eyebrow{
+    font-family:var(--font-mono); font-size:11.5px; letter-spacing:.12em;
+    text-transform:uppercase; color:var(--wing); display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{ content:""; width:22px; height:1px; background:var(--wing); display:inline-block; }
+  .section{ padding:120px 0; position:relative; }
+  .section-head{ margin-bottom:56px; max-width:640px; }
+  .section-head h2{ font-size:clamp(1.9rem,3.4vw,2.6rem); margin-top:14px; letter-spacing:-.01em; }
+  .section-head p{ margin-top:16px; color:var(--text-soft); font-size:16px; max-width:52ch; }
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    padding:20px 0; transition:background .35s var(--ease), border-color .35s var(--ease), padding .35s var(--ease);
+    border-bottom:1px solid transparent;
+  }
+  .site-header.scrolled{
+    background:rgba(13,23,33,0.82); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border-bottom-color:var(--border); padding:14px 0;
+  }
+  .site-header .container{ display:flex; align-items:center; justify-content:space-between; }
+  .brand{ display:flex; flex-direction:column; line-height:1.2; text-decoration:none; }
+  .brand .mark{ font-family:var(--font-mono); font-size:14px; font-weight:500; letter-spacing:.06em; color:var(--text); }
+  .brand .tag{ font-family:var(--font-mono); font-size:9.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--wing); }
+  .nav-links{ display:flex; gap:30px; }
+  .nav-links a{
+    font-family:var(--font-mono); font-size:12.5px; letter-spacing:.03em; text-decoration:none;
+    color:var(--wing); position:relative; padding-bottom:3px; transition:color .25s var(--ease);
+  }
+  .nav-links a::after{
+    content:""; position:absolute; left:0; bottom:0; width:0; height:1px; background:var(--gold);
+    transition:width .3s var(--ease);
+  }
+  .nav-links a:hover{ color:var(--text); }
+  .nav-links a:hover::after{ width:100%; }
+  .nav-links a.active{ color:var(--gold); }
+  .nav-links a.active::after{ width:100%; }
+  @media (max-width:760px){ .nav-links{ display:none; } }
+
+  /* ---------- hero ---------- */
+  .hero{
+    min-height:88vh; display:flex; flex-direction:column; justify-content:center;
+    padding:130px 0 80px; position:relative;
+  }
+
+  .hero-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:72px; align-items:center; position:relative; }
+  @media (max-width:940px){ .hero-grid{ grid-template-columns:1fr; gap:56px; } }
+
+  .hero-anim{ opacity:0; transform:translateY(26px); animation:fadeUp .8s var(--ease) forwards; }
+  @keyframes fadeUp{ to{ opacity:1; transform:translateY(0); } }
+
+  .hero-name{ font-size:clamp(2.5rem,5.6vw,4.1rem); font-weight:700; letter-spacing:-.02em; line-height:1.04; }
+  .hero-roles{
+    font-family:var(--font-mono); font-size:15px; color:var(--wing); margin-top:20px;
+    letter-spacing:.01em; display:flex; flex-wrap:wrap; gap:0 10px;
+  }
+  .hero-blurb{ margin-top:26px; font-size:16.5px; color:var(--text-soft); max-width:48ch; }
+  .hero-meta{ display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+  .chip{
+    display:inline-flex; align-items:center; gap:8px; font-family:var(--font-mono); font-size:12.5px;
+    color:var(--text); border:1px solid var(--border-strong); padding:9px 15px; border-radius:999px;
+    text-decoration:none; transition:border-color .25s var(--ease), transform .25s var(--ease);
+    background:rgba(255,255,255,0.02);
+  }
+  .chip:hover{ border-color:var(--gold); transform:translateY(-2px); }
+  .chip:active{ transform:translateY(0) scale(.97); }
+  .copy-target{ position:relative; }
+  .copy-target::before{
+    content:"Copied!"; position:absolute; left:50%; bottom:100%; transform:translateX(-50%) translateY(4px);
+    background:var(--gold); color:var(--bg); font-family:var(--font-mono); font-size:11px;
+    padding:4px 10px; border-radius:6px; white-space:nowrap; opacity:0; pointer-events:none;
+    transition:opacity .2s var(--ease), transform .2s var(--ease); margin-bottom:6px;
+  }
+  .copy-target.copied::before{ opacity:1; transform:translateX(-50%) translateY(-4px); }
+  .copy-icon{
+    display:inline-flex; width:12px; height:12px; margin-left:6px; color:var(--wing);
+    vertical-align:-1px; transition:color .2s var(--ease);
+  }
+  .copy-icon svg{ width:100%; height:100%; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .copy-target:hover .copy-icon{ color:var(--gold); }
+  .reply-note{
+    font-family:var(--font-mono); font-size:12px; color:var(--text-mute); margin-top:16px;
+  }
+  .chip svg{ width:14px; height:14px; stroke:var(--wing); }
+
+  .hero-cta{ display:flex; gap:16px; margin-top:38px; flex-wrap:wrap; }
+  .btn{
+    font-family:var(--font-mono); font-size:13px; letter-spacing:.03em; text-decoration:none;
+    padding:14px 26px; border-radius:7px; display:inline-flex; align-items:center; gap:9px;
+    transition:transform .28s var(--ease), box-shadow .28s var(--ease), border-color .28s var(--ease), color .28s var(--ease);
+  }
+  .btn-primary{ background:var(--gold); color:var(--bg); }
+  .btn-primary:hover{ transform:translateY(-3px); box-shadow:0 16px 32px rgba(227,169,75,.28); }
+  .btn-primary:active{ transform:translateY(-1px) scale(.97); }
+  .btn-secondary{ background:transparent; border:1px solid var(--border-strong); color:var(--text); }
+  .btn-secondary:hover{ border-color:var(--gold); color:var(--gold); transform:translateY(-3px); }
+  .btn-secondary:active{ transform:translateY(-1px) scale(.97); }
+  .btn svg{ fill:none; stroke:currentColor; flex:none; }
+
+  /* ---------- pipeline (signature diagram) ---------- */
+  .pipeline-panel{ position:relative; padding:8px; transition:transform .4s var(--ease); }
+  .pipeline-panel::before{
+    content:""; position:absolute; width:340px; height:340px; top:-70px; right:-50px;
+    background:radial-gradient(circle, rgba(227,169,75,.16), transparent 70%); pointer-events:none;
+  }
+  .pipeline-panel > *{ position:relative; }
+  .pipeline-label{
+    font-family:var(--font-mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--wing); display:flex; align-items:center; gap:8px; margin-bottom:16px;
+  }
+  .pipeline-label .dot{ width:6px; height:6px; border-radius:50%; background:var(--gold); animation:blink 1.8s ease-in-out infinite; }
+  @keyframes blink{ 0%,100%{ opacity:1; } 50%{ opacity:.25; } }
+  .pipeline-caption{
+    font-family:var(--font-mono); font-size:11.5px; color:var(--text-mute); margin-top:16px; line-height:1.6;
+  }
+
+  /* ---------- overview stats ---------- */
+  .stat-grid{ display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; }
+  @media (max-width:860px){ .stat-grid{ grid-template-columns:1fr; } }
+  .stat-card{
+    position:relative; overflow:hidden;
+    background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:26px 24px;
+    transition:transform .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .stat-card::after{
+    content:""; position:absolute; width:200px; height:200px; right:-70px; bottom:-70px; border-radius:50%;
+    background:radial-gradient(circle, var(--accent-soft), transparent 70%); pointer-events:none;
+  }
+  .stat-card:hover{ transform:translateY(-5px); border-color:var(--accent); box-shadow:0 16px 34px -12px var(--accent-soft); }
+  .stat-icon{
+    position:relative; width:38px; height:38px; border-radius:10px; background:var(--accent-soft);
+    display:flex; align-items:center; justify-content:center; margin-bottom:18px;
+  }
+  .stat-icon svg{ width:18px; height:18px; fill:none; stroke:var(--accent); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+  .stat-num{ position:relative; font-family:var(--font-display); font-size:2.4rem; font-weight:700; color:var(--accent); }
+  .stat-label{ position:relative; font-family:var(--font-mono); font-size:12px; color:var(--text-soft); margin-top:10px; line-height:1.5; }
+
+  .hub-glow{ transform-box:fill-box; transform-origin:50% 50%; animation:hubPulse 3s ease-in-out infinite; }
+  @keyframes hubPulse{ 0%,100%{ opacity:.5; transform:scale(1); } 50%{ opacity:.9; transform:scale(1.08); } }
+  .hub-ring{ transform-box:fill-box; transform-origin:50% 50%; animation:hubSpin 16s linear infinite; }
+  @keyframes hubSpin{ to{ transform:rotate(360deg); } }
+  .node-status{ animation:blink 1.8s ease-in-out infinite; }
+
+  /* ---------- reveal on scroll ---------- */
+  .reveal{ opacity:0; transform:translateY(28px); transition:opacity .7s var(--ease), transform .7s var(--ease); }
+  .reveal.is-visible{ opacity:1; transform:translateY(0); }
+
+  /* ---------- stack ---------- */
+  .category{ margin-bottom:46px; }
+  .category:last-child{ margin-bottom:0; }
+  .category-head{ display:flex; align-items:center; gap:16px; margin-bottom:20px; }
+  .category-name{ font-family:var(--font-display); font-size:16px; font-weight:600; color:var(--accent); white-space:nowrap; }
+  .category-rule{ flex:1; height:1.5px; background:var(--accent-soft); }
+  .parts-grid{ display:grid; grid-template-columns:repeat(auto-fill, minmax(216px,1fr)); gap:12px; }
+  .part{
+    background:linear-gradient(160deg, var(--accent-soft), var(--surface) 45%);
+    border:1px solid var(--border); border-left:3px solid var(--accent); border-radius:9px; padding:16px 18px 16px 16px;
+    transition:transform .28s var(--ease), border-color .28s var(--ease), box-shadow .28s var(--ease);
+  }
+  .part:hover{ transform:translateY(-3px); border-color:var(--accent); box-shadow:0 12px 26px var(--accent-soft); }
+  .part-row{ display:flex; align-items:center; gap:10px; }
+  .part-icon{ width:18px; height:18px; color:var(--accent); flex:none; transition:filter .28s var(--ease); }
+  .part-icon svg{ width:100%; height:100%; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+  .part:hover .part-icon{ filter:brightness(1.25); }
+  .part-name{ font-family:var(--font-body); font-size:13.5px; font-weight:600; color:var(--text); }
+  .part-desc{ font-family:var(--font-body); font-size:12px; color:var(--text-soft); margin-top:8px; line-height:1.45; }
+
+  .cat-gold{ --accent:#E3A94B; --accent-soft:rgba(227,169,75,0.18); }
+  .cat-teal{ --accent:#4FC7BE; --accent-soft:rgba(79,199,190,0.18); }
+  .cat-violet{ --accent:#9C8CFB; --accent-soft:rgba(156,140,251,0.18); }
+  .cat-pink{ --accent:#E786A6; --accent-soft:rgba(231,134,166,0.18); }
+  .cat-blue{ --accent:#5FA8E8; --accent-soft:rgba(95,168,232,0.18); }
+  .cat-green{ --accent:#6FCF97; --accent-soft:rgba(111,207,151,0.18); }
+  .cat-rust{ --accent:#D97A4E; --accent-soft:rgba(217,122,78,0.18); }
+
+  /* ---------- experience ---------- */
+  .timeline{ position:relative; padding-left:34px; }
+  .timeline::before{
+    content:""; position:absolute; left:5px; top:6px; bottom:6px; width:1px; background:var(--border-strong);
+  }
+  .timeline-item{ position:relative; padding-bottom:28px; }
+  .timeline-item:last-child{ padding-bottom:0; }
+  .timeline-item::before{
+    content:""; position:absolute; left:-34px; top:6px; width:11px; height:11px; border-radius:50%;
+    background:var(--bg); border:2px solid var(--accent);
+  }
+  .timeline-item.current::before{ animation:blink 1.8s ease-in-out infinite; }
+  .role-card{
+    position:relative; overflow:hidden;
+    background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:26px 28px;
+    transition:transform .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .role-card::after{
+    content:""; position:absolute; width:220px; height:220px; right:-80px; bottom:-90px; border-radius:50%;
+    background:radial-gradient(circle, var(--accent-soft), transparent 70%); pointer-events:none;
+  }
+  .role-card:hover{ transform:translateY(-4px); border-color:var(--accent); box-shadow:0 16px 34px -14px var(--accent-soft); }
+  .role-icon{
+    position:relative; width:38px; height:38px; border-radius:10px; background:var(--accent-soft);
+    display:flex; align-items:center; justify-content:center; margin-bottom:16px;
+  }
+  .role-icon svg{ width:19px; height:19px; fill:none; stroke:var(--accent); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+  .current-badge{
+    position:relative; font-family:var(--font-mono); font-size:11px; color:var(--accent); background:var(--accent-soft);
+    padding:3px 10px; border-radius:999px; display:inline-block; margin-bottom:10px;
+  }
+  .role-title{ position:relative; font-size:1.3rem; font-weight:600; }
+  .role-meta{ position:relative; font-family:var(--font-mono); font-size:12.5px; color:var(--accent); margin-top:6px; }
+  .role-bullets{ position:relative; margin-top:18px; display:flex; flex-direction:column; gap:9px; }
+  .role-bullets li{ font-size:15px; color:var(--text-soft); padding-left:18px; position:relative; }
+  .role-bullets li::before{
+    content:""; position:absolute; left:0; top:9px; width:6px; height:1px; background:var(--wing);
+  }
+
+  /* ---------- certifications ---------- */
+  .stamp-grid{ display:grid; grid-template-columns:repeat(2, 1fr); gap:28px; }
+  @media (max-width:760px){ .stamp-grid{ grid-template-columns:1fr; } }
+  .stamp{
+    position:relative; overflow:hidden;
+    background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:28px 26px;
+    display:flex; gap:22px; align-items:flex-start;
+    transition:transform .35s var(--ease), border-color .35s var(--ease), box-shadow .35s var(--ease);
+  }
+  .stamp::after{
+    content:""; position:absolute; width:220px; height:220px; right:-80px; top:-80px; border-radius:50%;
+    background:radial-gradient(circle, var(--accent-soft), transparent 70%); pointer-events:none;
+  }
+  .stamp:hover{ transform:translateY(-4px); border-color:var(--accent); box-shadow:0 16px 34px -14px var(--accent-soft); }
+  .stamp-count{
+    position:absolute; top:18px; right:18px; display:flex; align-items:baseline; gap:4px;
+    font-family:var(--font-mono); font-size:11px; color:var(--text-soft);
+    background:var(--accent-soft); padding:4px 11px; border-radius:999px;
+  }
+  .stamp-count .stat-num{ font-family:var(--font-mono); font-size:12px; font-weight:600; color:var(--accent); }
+  .stamp-badge{
+    position:relative; flex:none; width:84px; height:84px; border-radius:50%; border:2px dashed var(--accent-soft);
+    display:flex; align-items:center; justify-content:center; text-align:center;
+    font-family:var(--font-mono); font-size:10.5px; letter-spacing:.03em; color:var(--accent);
+    transition:transform .4s var(--ease), border-color .4s var(--ease); padding:6px;
+  }
+  .stamp:nth-child(1) .stamp-badge{ transform:rotate(-6deg); }
+  .stamp:nth-child(2) .stamp-badge{ transform:rotate(5deg); }
+  .stamp:nth-child(3) .stamp-badge{ transform:rotate(-4deg); }
+  .stamp:nth-child(4) .stamp-badge{ transform:rotate(6deg); }
+  .stamp:hover .stamp-badge{ transform:rotate(0deg); border-color:var(--accent); }
+  .stamp-body{ position:relative; padding-right:64px; }
+  .stamp-body h3{ font-size:16px; font-weight:600; }
+  .stamp-date{ font-family:var(--font-mono); font-size:11px; color:var(--accent); margin-top:4px; display:block; }
+  .stamp-list{ margin-top:12px; display:flex; flex-direction:column; gap:6px; }
+  .stamp-list li{ font-size:13px; color:var(--text-soft); padding-left:14px; position:relative; }
+  .stamp-list li::before{
+    content:""; position:absolute; left:0; top:7px; width:4px; height:4px; border-radius:50%; background:var(--accent);
+  }
+
+  /* ---------- education ---------- */
+  .education-card{
+    position:relative; overflow:hidden; display:flex; align-items:center; gap:20px; flex-wrap:wrap;
+    background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:24px 26px;
+    transition:transform .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .education-card:hover{ transform:translateY(-4px); border-color:var(--gold); box-shadow:0 16px 34px -14px var(--gold-soft); }
+  .education-icon{
+    flex:none; width:38px; height:38px; border-radius:10px; background:var(--gold-soft);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .education-icon svg{ width:19px; height:19px; fill:none; stroke:var(--gold); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+  .education-info{ flex:1; min-width:200px; }
+  .education-card h3{ font-size:1.15rem; font-weight:600; }
+  .education-card .meta{ font-family:var(--font-mono); font-size:12.5px; color:var(--wing); margin-top:6px; }
+  .education-card .years{ font-family:var(--font-mono); font-size:13px; color:var(--gold); margin-left:auto; }
+
+  /* ---------- contact ---------- */
+  .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  @media (max-width:860px){ .contact-grid{ grid-template-columns:1fr; gap:36px; } }
+  .console{
+    position:relative; overflow:hidden;
+    background:#16222D; border:1px solid var(--border); border-radius:14px; padding:26px 26px 22px;
+    font-family:var(--font-mono); font-size:13.5px; color:var(--text); line-height:1.9; overflow-wrap:break-word;
+  }
+  .console::after{
+    content:""; position:absolute; width:160px; height:160px; right:-70px; bottom:-80px; border-radius:50%;
+    background:radial-gradient(circle, var(--accent-soft), transparent 70%); opacity:.55; pointer-events:none;
+  }
+  .console > *{ position:relative; }
+  .console .k{ color:var(--wing-light); }
+  .console .v{ color:var(--accent); text-decoration:none; }
+  .console .v:hover{ text-decoration:underline; }
+  .console-dots{ display:flex; gap:6px; margin-bottom:16px; }
+  .console-dots span{ width:9px; height:9px; border-radius:50%; background:rgba(255,255,255,.12); }
+  .console-cursor{
+    color:var(--accent); font-weight:700; margin-top:4px; animation:cursorBlink 1s step-end infinite;
+  }
+  @keyframes cursorBlink{ 0%,50%{ opacity:1; } 50.01%,100%{ opacity:0; } }
+  .contact-actions{ display:flex; gap:16px; margin-top:30px; flex-wrap:wrap; }
+
+  /* ---------- footer ---------- */
+  .site-footer{ border-top:1px solid var(--border); }
+  .footer-top-row{
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;
+    padding-top:32px; padding-bottom:24px;
+  }
+  .footer-brand{ display:flex; flex-direction:column; line-height:1.2; text-decoration:none; }
+  .footer-brand .mark{ font-family:var(--font-mono); font-size:13px; font-weight:500; letter-spacing:.06em; color:var(--text); }
+  .footer-brand .tag{ font-family:var(--font-mono); font-size:9px; letter-spacing:.14em; text-transform:uppercase; color:var(--wing); }
+  .footer-links{ display:flex; gap:24px; flex-wrap:wrap; }
+  .footer-links a{
+    font-family:var(--font-mono); font-size:12px; color:var(--wing); text-decoration:none;
+    transition:color .25s var(--ease);
+  }
+  .footer-links a:hover{ color:var(--gold); }
+  .footer-back{
+    font-family:var(--font-mono); font-size:12px; color:var(--text); text-decoration:none;
+    display:inline-flex; align-items:center; gap:6px; transition:color .25s var(--ease);
+  }
+  .footer-back .arrow{ display:inline-block; transition:transform .25s var(--ease); }
+  .footer-back:hover{ color:var(--gold); }
+  .footer-back:hover .arrow{ transform:translateY(-2px); }
+  .footer-bottom-row{
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    padding-top:16px; padding-bottom:28px; border-top:1px solid var(--border);
+    font-family:var(--font-mono); font-size:11px; color:var(--text-mute);
+  }
+
+  @media (max-width:600px){
+    .section{ padding:84px 0; }
+    .stat-grid, .contact-grid{ gap:12px; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{
+      animation-duration:.01ms !important; animation-iteration-count:1 !important;
+      transition-duration:.01ms !important; scroll-behavior:auto !important;
+    }
+  }
+
+  @media print{
+    .starfield, .hub-glow, .stat-card::after, .role-card::after, .stamp::after, .console::after,
+    .pipeline-panel::before, .site-header, .hero-cta, .contact-actions, .site-footer{
+      display:none !important;
+    }
+    body{ background:#fff; color:#111; }
+    .stat-num, .part-name, .role-title, h1, h2, h3{ color:#111 !important; }
+    .stat-label, .part-desc, .role-meta, .text-soft, p{ color:#333 !important; }
+    .hero{ min-height:auto; padding-top:20px; }
+    .stat-card, .part, .stamp, .role-card, .console, .education-card{
+      background:#fff !important; border:1px solid #ccc !important; box-shadow:none !important;
+    }
+    a{ color:#111 !important; text-decoration:underline; }
+    .section{ padding:32px 0; }
+    svg circle.node-status, svg .hub-ring, svg g > animateMotion{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="starfield" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+      <circle cx="1023.1" cy="22.5" r="0.83" fill="#EDEFF2" opacity="0.27"/>
+<circle cx="1178.4" cy="609.0" r="1.57" fill="#EDEFF2" opacity="0.2"/>
+<circle cx="675.1" cy="26.8" r="0.76" fill="#EDEFF2" opacity="0.43"/>
+<circle cx="42.5" cy="179.0" r="1.28" fill="#EDEFF2" opacity="0.45"/>
+<circle cx="352.7" cy="530.3" r="1.47" fill="#EDEFF2" opacity="0.15"/>
+<circle cx="1289.3" cy="628.3" r="0.91" fill="#EDEFF2" opacity="0.24"/>
+<circle cx="1531.5" cy="302.9" r="0.61" fill="#EDEFF2" opacity="0.2"/>
+<circle cx="1356.0" cy="543.4" r="1.47" fill="#EDEFF2" opacity="0.55"/>
+<circle cx="858.0" cy="875.8" r="0.95" fill="#EDEFF2" opacity="0.45"/>
+<circle cx="1327.0" cy="556.7" r="1.53" fill="#EDEFF2" opacity="0.47"/>
+<circle cx="1127.3" cy="41.2" r="0.77" fill="#EDEFF2" opacity="0.31"/>
+<circle cx="127.7" cy="209.5" r="0.62" fill="#EDEFF2" opacity="0.3"/>
+<circle cx="1017.1" cy="328.3" r="0.94" fill="#EDEFF2" opacity="0.27"/>
+<circle cx="427.2" cy="843.0" r="1.28" fill="#EDEFF2" opacity="0.49"/>
+<circle cx="273.8" cy="656.2" r="0.7" fill="#EDEFF2" opacity="0.36"/>
+<circle cx="1583.2" cy="576.0" r="1.17" fill="#EDEFF2" opacity="0.53"/>
+<circle cx="1348.6" cy="698.4" r="0.77" fill="#EDEFF2" opacity="0.17"/>
+<circle cx="504.7" cy="241.0" r="0.75" fill="#EDEFF2" opacity="0.67"/>
+<circle cx="1402.2" cy="283.2" r="1.29" fill="#EDEFF2" opacity="0.37"/>
+<circle cx="1463.3" cy="413.0" r="0.82" fill="#EDEFF2" opacity="0.29"/>
+<circle cx="898.2" cy="236.5" r="1.2" fill="#EDEFF2" opacity="0.64"/>
+<circle cx="639.0" cy="197.4" r="1.7" fill="#EDEFF2" opacity="0.43"/>
+<circle cx="145.5" cy="42.4" r="0.63" fill="#EDEFF2" opacity="0.5"/>
+<circle cx="1267.3" cy="379.9" r="0.58" fill="#EDEFF2" opacity="0.36"/>
+<circle cx="1593.8" cy="476.2" r="1.67" fill="#EDEFF2" opacity="0.62"/>
+<circle cx="18.4" cy="648.6" r="1.32" fill="#EDEFF2" opacity="0.45"/>
+<circle cx="426.9" cy="576.9" r="0.63" fill="#EDEFF2" opacity="0.39"/>
+<circle cx="726.0" cy="858.4" r="1.55" fill="#EDEFF2" opacity="0.29"/>
+<circle cx="800.9" cy="160.8" r="1.6" fill="#EDEFF2" opacity="0.63"/>
+<circle cx="477.5" cy="575.1" r="1.23" fill="#EDEFF2" opacity="0.23"/>
+<circle cx="1220.0" cy="485.4" r="1.43" fill="#EDEFF2" opacity="0.44"/>
+<circle cx="0.9" cy="291.7" r="0.52" fill="#EDEFF2" opacity="0.66"/>
+<circle cx="1406.0" cy="748.5" r="0.87" fill="#EDEFF2" opacity="0.18"/>
+<circle cx="1404.8" cy="852.3" r="0.6" fill="#EDEFF2" opacity="0.42"/>
+<circle cx="110.7" cy="684.5" r="1.42" fill="#EDEFF2" opacity="0.22"/>
+<circle cx="760.5" cy="494.8" r="0.82" fill="#EDEFF2" opacity="0.63"/>
+<circle cx="677.0" cy="190.6" r="1.15" fill="#EDEFF2" opacity="0.55"/>
+<circle cx="321.8" cy="280.5" r="1.69" fill="#EDEFF2" opacity="0.51"/>
+<circle cx="701.0" cy="465.8" r="0.65" fill="#EDEFF2" opacity="0.27"/>
+<circle cx="540.9" cy="529.5" r="0.78" fill="#EDEFF2" opacity="0.27"/>
+<circle cx="113.6" cy="568.0" r="0.77" fill="#EDEFF2" opacity="0.65"/>
+<circle cx="1375.4" cy="63.8" r="0.79" fill="#EDEFF2" opacity="0.52"/>
+<circle cx="342.8" cy="119.1" r="1.62" fill="#EDEFF2" opacity="0.46"/>
+<circle cx="756.3" cy="706.2" r="1.47" fill="#EDEFF2" opacity="0.25"/>
+<circle cx="155.1" cy="387.9" r="1.01" fill="#EDEFF2" opacity="0.41"/>
+<circle cx="1166.5" cy="606.0" r="1.68" fill="#EDEFF2" opacity="0.2"/>
+<circle cx="644.2" cy="305.4" r="1.53" fill="#EDEFF2" opacity="0.29"/>
+<circle cx="304.3" cy="403.8" r="1.01" fill="#EDEFF2" opacity="0.3"/>
+<circle cx="399.7" cy="830.9" r="1.03" fill="#EDEFF2" opacity="0.62"/>
+<circle cx="880.5" cy="45.5" r="1.7" fill="#EDEFF2" opacity="0.61"/>
+<circle cx="1550.4" cy="833.7" r="1.52" fill="#EDEFF2" opacity="0.24"/>
+<circle cx="777.0" cy="192.4" r="0.98" fill="#EDEFF2" opacity="0.18"/>
+<circle cx="606.4" cy="886.8" r="0.82" fill="#EDEFF2" opacity="0.58"/>
+<circle cx="728.0" cy="380.7" r="1.65" fill="#EDEFF2" opacity="0.7"/>
+<circle cx="889.2" cy="646.6" r="0.69" fill="#EDEFF2" opacity="0.31"/>
+<circle cx="1549.9" cy="521.3" r="1.15" fill="#EDEFF2" opacity="0.56"/>
+<circle cx="91.5" cy="525.8" r="1.1" fill="#EDEFF2" opacity="0.62"/>
+<circle cx="251.9" cy="864.7" r="0.6" fill="#EDEFF2" opacity="0.25"/>
+<circle cx="952.1" cy="607.7" r="0.78" fill="#EDEFF2" opacity="0.22"/>
+<circle cx="1424.5" cy="221.6" r="1.21" fill="#EDEFF2" opacity="0.49"/>
+<circle cx="670.8" cy="525.3" r="1.13" fill="#EDEFF2" opacity="0.66"/>
+<circle cx="326.8" cy="644.6" r="0.79" fill="#EDEFF2" opacity="0.37"/>
+<circle cx="1074.7" cy="270.0" r="0.88" fill="#EDEFF2" opacity="0.56"/>
+<circle cx="116.1" cy="412.5" r="1.7" fill="#EDEFF2" opacity="0.7"/>
+<circle cx="117.2" cy="191.8" r="0.82" fill="#EDEFF2" opacity="0.66"/>
+<circle cx="1409.4" cy="791.3" r="0.94" fill="#EDEFF2" opacity="0.24"/>
+<circle cx="1334.0" cy="633.2" r="1.23" fill="#EDEFF2" opacity="0.69"/>
+<circle cx="1046.4" cy="7.0" r="1.48" fill="#EDEFF2" opacity="0.31"/>
+<circle cx="1061.4" cy="845.0" r="0.66" fill="#EDEFF2" opacity="0.21"/>
+<circle cx="171.3" cy="497.9" r="0.83" fill="#EDEFF2" opacity="0.48"/>
+<circle cx="1148.2" cy="183.2" r="1.26" fill="#EDEFF2" opacity="0.3"/>
+<circle cx="781.7" cy="814.8" r="1.52" fill="#EDEFF2" opacity="0.2"/>
+<circle cx="677.7" cy="249.0" r="0.5" fill="#EDEFF2" opacity="0.57"/>
+<circle cx="1019.4" cy="235.8" r="1.39" fill="#EDEFF2" opacity="0.45"/>
+<circle cx="684.3" cy="8.7" r="0.59" fill="#EDEFF2" opacity="0.64"/>
+<circle cx="1446.3" cy="491.0" r="1.5" fill="#EDEFF2" opacity="0.47"/>
+<circle cx="237.0" cy="114.7" r="0.87" fill="#EDEFF2" opacity="0.64"/>
+<circle cx="1273.8" cy="774.6" r="1.58" fill="#EDEFF2" opacity="0.27"/>
+<circle cx="399.2" cy="92.5" r="1.44" fill="#EDEFF2" opacity="0.64"/>
+<circle cx="650.2" cy="558.6" r="0.69" fill="#EDEFF2" opacity="0.66"/>
+<circle cx="1383.4" cy="878.6" r="1.47" fill="#EDEFF2" opacity="0.63"/>
+<circle cx="39.7" cy="662.9" r="0.9" fill="#EDEFF2" opacity="0.66"/>
+<circle cx="1283.6" cy="777.7" r="1.47" fill="#EDEFF2" opacity="0.3"/>
+<circle cx="1259.8" cy="97.3" r="1.55" fill="#EDEFF2" opacity="0.62"/>
+<circle cx="355.9" cy="734.9" r="1.05" fill="#EDEFF2" opacity="0.32"/>
+<circle cx="1272.6" cy="204.8" r="0.53" fill="#EDEFF2" opacity="0.26"/>
+<circle cx="525.2" cy="777.9" r="1.66" fill="#EDEFF2" opacity="0.3"/>
+<circle cx="1026.4" cy="359.7" r="1.68" fill="#EDEFF2" opacity="0.44"/>
+<circle cx="1502.8" cy="103.8" r="1.66" fill="#EDEFF2" opacity="0.25"/>
+<circle cx="1540.1" cy="238.9" r="0.63" fill="#EDEFF2" opacity="0.39"/>
+<circle cx="1165.7" cy="282.3" r="1.23" fill="#EDEFF2" opacity="0.43"/>
+<circle cx="616.3" cy="518.9" r="0.81" fill="#EDEFF2" opacity="0.54"/>
+<circle cx="2.7" cy="833.0" r="1.15" fill="#EDEFF2" opacity="0.55"/>
+<circle cx="1187.1" cy="603.6" r="0.94" fill="#EDEFF2" opacity="0.19"/>
+<circle cx="1062.8" cy="297.2" r="0.88" fill="#EDEFF2" opacity="0.62"/>
+<circle cx="1151.6" cy="270.3" r="0.87" fill="#EDEFF2" opacity="0.37"/>
+<circle cx="643.8" cy="266.1" r="0.65" fill="#EDEFF2" opacity="0.38"/>
+<circle cx="1504.6" cy="609.6" r="1.58" fill="#EDEFF2" opacity="0.49"/>
+<circle cx="481.5" cy="493.1" r="0.5" fill="#EDEFF2" opacity="0.31"/>
+<circle cx="687.8" cy="522.0" r="1.29" fill="#EDEFF2" opacity="0.41"/>
+<circle cx="707.5" cy="192.3" r="1.07" fill="#EDEFF2" opacity="0.65"/>
+<circle cx="1273.6" cy="152.7" r="0.6" fill="#EDEFF2" opacity="0.43"/>
+<circle cx="1012.7" cy="301.7" r="1.48" fill="#EDEFF2" opacity="0.56"/>
+<circle cx="1076.5" cy="202.2" r="0.74" fill="#EDEFF2" opacity="0.16"/>
+<circle cx="391.7" cy="427.6" r="1.52" fill="#EDEFF2" opacity="0.19"/>
+<circle cx="663.1" cy="566.8" r="0.73" fill="#EDEFF2" opacity="0.53"/>
+<circle cx="791.0" cy="219.6" r="1.29" fill="#EDEFF2" opacity="0.15"/>
+<circle cx="1201.5" cy="693.0" r="0.63" fill="#EDEFF2" opacity="0.38"/>
+<circle cx="281.4" cy="862.2" r="1.12" fill="#EDEFF2" opacity="0.18"/>
+<circle cx="398.7" cy="763.5" r="1.05" fill="#EDEFF2" opacity="0.59"/>
+    </svg>
+  </div>
+
+  <svg style="position:absolute; width:0; height:0; overflow:hidden;" aria-hidden="true">
+    <defs>
+      <symbol id="i-kanban" viewBox="0 0 24 24"><rect x="3" y="5" width="5" height="14" rx="1"/><rect x="10" y="5" width="5" height="9" rx="1"/><rect x="17" y="5" width="5" height="11.5" rx="1"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12.2l2 2 4-4.2"/></symbol>
+      <symbol id="i-nodes" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.1"/><circle cx="6" cy="18" r="2.1"/><circle cx="18" cy="12" r="2.1"/><path d="M8 7l7 4M8 17l7-4"/></symbol>
+      <symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5z"/></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.4" cy="7.4" r="1.3"/></symbol>
+      <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/><path d="M9 8h6M9 12h6"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></symbol>
+      <symbol id="i-form" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 10a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6z"/><path d="M10 20a2 2 0 0 0 4 0"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8 3 12l5 4"/><path d="M16 8l5 4-5 4"/></symbol>
+      <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></symbol>
+      <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9"/></symbol>
+      <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 8v8M6 9a6 6 0 0 0 6 6h4"/></symbol>
+      <symbol id="i-window-code" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 9.5l-2.5 2.5L9 14.5M15 9.5l2.5 2.5-2.5 2.5"/></symbol>
+      <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 2c3 2 5 6 5 10 0 3-2 5-2 5H9s-2-2-2-5c0-4 2-8 5-10z"/><circle cx="12" cy="10" r="1.5"/><path d="M9 17l-2 4M15 17l2 4"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></symbol>
+      <symbol id="i-message-square" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M8 20l4-4 4 4"/></symbol>
+      <symbol id="i-list-check" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2 2.3-2.2M4 18l1.2 1.2 2.3-2.2"/></symbol>
+      <symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9.5h18M9.5 9.5v10.5"/></symbol>
+      <symbol id="i-notebook" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 3v18M8.5 8h7M8.5 13h7"/></symbol>
+      <symbol id="i-apps" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.2"/><rect x="14" y="4" width="6" height="6" rx="1.2"/><rect x="4" y="14" width="6" height="6" rx="1.2"/><rect x="14" y="14" width="6" height="6" rx="1.2"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+      <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="6" rx="1.4"/><rect x="4" y="14" width="16" height="6" rx="1.4"/><path d="M8 7h.01M8 17h.01"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></symbol>
+      <symbol id="i-play-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.3l6 3.7-6 3.7V8.3z"/></symbol>
+      <symbol id="i-browser" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9.2h18"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></symbol>
+      <symbol id="i-graduation" viewBox="0 0 24 24"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M6.5 9.8v4.7c0 1.6 2.5 3 5.5 3s5.5-1.4 5.5-3V9.8"/><path d="M21 8v6"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M6 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v2"/></symbol>
+      <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container">
+      <a href="#hero" class="brand">
+        <span class="mark">CJFB</span>
+        <span class="tag">Automation Architect</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#systems">Systems</a>
+        <a href="#stack">Stack</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-name hero-anim" style="animation-delay:.05s">Carl Jeff Falcon Balderas</h1>
+            <p class="hero-roles hero-anim" style="animation-delay:.2s">
+              <span>GHL Automation Architect</span><span>—</span><span>AI Agent Developer</span><span>—</span><span>CRM Systems Engineer</span><span>—</span><span>Web Builder</span>
+            </p>
+            <p class="hero-blurb hero-anim" style="animation-delay:.35s">
+              I make business tools work together so teams can focus on clients instead of data entry — connecting GoHighLevel, QuickBooks Online, DisputeFox, and AI across 38+ live workflows.
+            </p>
+
+            <div class="hero-meta hero-anim" style="animation-delay:.5s">
+              <a class="chip copy-target" href="mailto:carljeffbalderas31@gmail.com" data-copy="carljeffbalderas31@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
+                carljeffbalderas31@gmail.com
+              </a>
+              <a class="chip copy-target" href="tel:+639621306039" data-copy="+63 962 130 6039">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 12l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
+                +63 962 130 6039
+              </a>
+              <span class="chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                Philippines
+              </span>
+            </div>
+
+            <div class="hero-cta hero-anim" style="animation-delay:.65s">
+              <a class="btn btn-primary" href="#stack">See the stack ↓</a>
+              <a class="btn btn-secondary" href="#contact">Get in touch</a>
+            </div>
+          </div>
+
+          <div class="pipeline-panel hero-anim" id="pipelinePanel" style="animation-delay:.3s">
+            <div class="pipeline-label"><span class="dot"></span> Core automation loop</div>
+            <svg viewBox="0 0 480 460" width="100%">
+              <defs>
+                <filter id="nodeShadow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.4"/>
+                </filter>
+                <linearGradient id="lineGHL" x1="205" y1="186.3" x2="118.2" y2="78" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#E3A94B" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#4FC7BE"/>
+                </linearGradient>
+                <linearGradient id="lineDF" x1="275" y1="186.3" x2="361.8" y2="78" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#E3A94B" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#9C8CFB"/>
+                </linearGradient>
+                <linearGradient id="lineQB" x1="275.2" y1="273.5" x2="361.5" y2="380" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#E3A94B" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#5FA8E8"/>
+                </linearGradient>
+                <linearGradient id="lineAI" x1="204.8" y1="273.5" x2="118.5" y2="380" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#E3A94B" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#E786A6"/>
+                </linearGradient>
+              </defs>
+
+              <path d="M205,186.3 L118.2,78" fill="none" stroke="url(#lineGHL)" stroke-width="1.2"/>
+              <path d="M275,186.3 L361.8,78" fill="none" stroke="url(#lineDF)" stroke-width="1.2"/>
+              <path d="M275.2,273.5 L361.5,380" fill="none" stroke="url(#lineQB)" stroke-width="1.2"/>
+              <path d="M204.8,273.5 L118.5,380" fill="none" stroke="url(#lineAI)" stroke-width="1.2"/>
+
+              <g filter="url(#nodeShadow)">
+                <rect x="20" y="20" width="150" height="58" rx="10" fill="#1B2A38" stroke="rgba(79,199,190,0.4)" stroke-width="1"/>
+                <circle cx="47" cy="49" r="13" fill="rgba(79,199,190,0.16)"/>
+                <use href="#i-kanban" x="39" y="41" width="16" height="16" stroke="#4FC7BE" fill="none" stroke-width="1.7"/>
+                <text x="68" y="45" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#EDEFF2">GoHighLevel</text>
+                <text x="68" y="63" font-family="JetBrains Mono" font-size="10" fill="#9BB2C4">Lead intake</text>
+                <circle cx="156" cy="34" r="3.5" fill="#4FC7BE" class="node-status" style="animation-delay:0s"/>
+              </g>
+
+              <g filter="url(#nodeShadow)">
+                <rect x="310" y="20" width="150" height="58" rx="10" fill="#1B2A38" stroke="rgba(156,140,251,0.4)" stroke-width="1"/>
+                <circle cx="337" cy="49" r="13" fill="rgba(156,140,251,0.16)"/>
+                <use href="#i-shield" x="329" y="41" width="16" height="16" stroke="#9C8CFB" fill="none" stroke-width="1.7"/>
+                <text x="358" y="45" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#EDEFF2">DisputeFox</text>
+                <text x="358" y="63" font-family="JetBrains Mono" font-size="10" fill="#9BB2C4">Credit repair</text>
+                <circle cx="446" cy="34" r="3.5" fill="#9C8CFB" class="node-status" style="animation-delay:.4s"/>
+              </g>
+
+              <g filter="url(#nodeShadow)">
+                <rect x="310" y="380" width="150" height="58" rx="10" fill="#1B2A38" stroke="rgba(95,168,232,0.4)" stroke-width="1"/>
+                <circle cx="337" cy="409" r="13" fill="rgba(95,168,232,0.16)"/>
+                <use href="#i-receipt" x="329" y="401" width="16" height="16" stroke="#5FA8E8" fill="none" stroke-width="1.7"/>
+                <text x="358" y="405" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#EDEFF2">QuickBooks</text>
+                <text x="358" y="423" font-family="JetBrains Mono" font-size="10" fill="#9BB2C4">Invoice sync</text>
+                <circle cx="446" cy="394" r="3.5" fill="#5FA8E8" class="node-status" style="animation-delay:.8s"/>
+              </g>
+
+              <g filter="url(#nodeShadow)">
+                <rect x="20" y="380" width="150" height="58" rx="10" fill="#1B2A38" stroke="rgba(231,134,166,0.4)" stroke-width="1"/>
+                <circle cx="47" cy="409" r="13" fill="rgba(231,134,166,0.16)"/>
+                <use href="#i-spark" x="39" y="401" width="16" height="16" stroke="#E786A6" fill="none" stroke-width="1.7"/>
+                <text x="68" y="405" font-family="IBM Plex Sans" font-size="13" font-weight="600" fill="#EDEFF2">AI agents</text>
+                <text x="68" y="423" font-family="JetBrains Mono" font-size="10" fill="#9BB2C4">Always on</text>
+                <circle cx="156" cy="394" r="3.5" fill="#E786A6" class="node-status" style="animation-delay:1.2s"/>
+              </g>
+
+              <circle cx="240" cy="230" r="70" fill="rgba(227,169,75,0.14)" class="hub-glow"/>
+              <circle cx="240" cy="230" r="66" fill="none" stroke="#E3A94B" stroke-width="1.5" stroke-dasharray="3 7" opacity="0.55" class="hub-ring"/>
+              <circle cx="240" cy="230" r="56" fill="#1B2A38" stroke="#E3A94B" stroke-width="1.5"/>
+              <text x="240" y="226" text-anchor="middle" font-family="Space Grotesk" font-size="16" font-weight="700" fill="#EDEFF2">n8n</text>
+              <text x="240" y="245" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#E3A94B">Orchestrator</text>
+
+              <g><circle r="7" fill="#4FC7BE" opacity="0.4" style="filter:blur(3px)"/><circle r="3" fill="#4FC7BE"/>
+                <animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M205,186.3 L118.2,78"/></g>
+              <g><circle r="7" fill="#9C8CFB" opacity="0.4" style="filter:blur(3px)"/><circle r="3" fill="#9C8CFB"/>
+                <animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite" path="M275,186.3 L361.8,78"/></g>
+              <g><circle r="7" fill="#5FA8E8" opacity="0.4" style="filter:blur(3px)"/><circle r="3" fill="#5FA8E8"/>
+                <animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M275.2,273.5 L361.5,380"/></g>
+              <g><circle r="7" fill="#E786A6" opacity="0.4" style="filter:blur(3px)"/><circle r="3" fill="#E786A6"/>
+                <animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M204.8,273.5 L118.5,380"/></g>
+            </svg>
+            <p class="pipeline-caption">n8n sits at the center, orchestrating the sync between GoHighLevel, DisputeFox, and QuickBooks, while a team of AI agents watches the whole system — self-correcting and escalating what they can't fix.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SYSTEMS ================= -->
+    <section class="section" id="systems">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Overview</p>
+          <h2 class="reveal">Systems in production</h2>
+          <p class="reveal">
+            At Bridgepoint Business Collective, I maintain the automation layer connecting GoHighLevel, QuickBooks Online, DisputeFox, and AI tools — handling lead intake, financial syncing, credit repair tracking, and pipeline management automatically, so the team spends its time on clients instead of data entry.
+          </p>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-card cat-teal reveal">
+            <div class="stat-icon"><svg><use href="#i-nodes"/></svg></div>
+            <div class="stat-num" data-target="38" data-suffix="+">0</div>
+            <div class="stat-label">Active workflows running in production</div>
+          </div>
+          <div class="stat-card cat-gold reveal" style="transition-delay:.05s">
+            <div class="stat-icon"><svg><use href="#i-kanban"/></svg></div>
+            <div class="stat-num" data-target="23" data-suffix="+">0</div>
+            <div class="stat-label">Pipeline stages across 3 client journeys</div>
+          </div>
+          <div class="stat-card cat-pink reveal" style="transition-delay:.1s">
+            <div class="stat-icon"><svg><use href="#i-spark"/></svg></div>
+            <div class="stat-num" data-target="6" data-suffix="+">0</div>
+            <div class="stat-label">AI agents watching the system, always on</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STACK ================= -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Toolkit</p>
+          <h2 class="reveal">Tech stack</h2>
+          <p class="reveal">Every tool in active use, grouped the way I actually work with them.</p>
+        </div>
+
+        <div class="category reveal cat-gold">
+          <div class="category-head"><span class="category-name">CRM &amp; pipeline management</span><span class="category-rule"></span></div>
+          <div class="parts-grid">
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-kanban"/></svg></span><span class="part-name">GoHighLevel (GHL)</span></div><div class="part-desc">Funnels, pipelines, automations, tags, custom fields, smart lists</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-shield"/></svg></span><span class="part-name">DisputeFox</span></div><div class="part-desc">Credit repair pipeline integration, client sync, billing sync, round management</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-nodes"/></svg></span><span class="part-name">GHL workflow design</span></div><div class="part-desc">50+ workflows built and maintained</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-message"/></svg></span><span class="part-name">Social lead entry automation</span></div><div class="part-desc">Instagram DM, Facebook and Instagram comments</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-tag"/></svg></span><span class="part-name">Contact tagging strategy</span></div><div class="part-desc">Tag registry management across pipelines</div></div>
+          </div>
+        </div>
+
+        <div class="category reveal cat-teal">
+          <div class="category-head"><span class="category-name">Automation &amp; integration</span><span class="category-rule"></span></div>
+          <div class="parts-grid">
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-nodes"/></svg></span><span class="part-name">n8n (self-hosted)</span></div><div class="part-desc">Workflow architecture, node design, REST API manipulation</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-receipt"/></svg></span><span class="part-name">QuickBooks Online / Intuit API</span></div><div class="part-desc">CDC webhooks, OAuth, customer and invoice sync</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-bolt"/></svg></span><span class="part-name">Zapier</span></div><div class="part-desc">Webhook bridging for DisputeFox events</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-form"/></svg></span><span class="part-name">Web form development</span></div><div class="part-desc">HTML, webhook-to-GHL pipelines, A2P 10DLC compliant</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-bell"/></svg></span><span class="part-name">Slack alert routing</span></div><div class="part-desc">Real-time notification routing for the team</div></div>
+          </div>
+        </div>
+
+        <div class="category reveal cat-violet">
+          <div class="category-head"><span class="category-name">Development &amp; scripting</span><span class="category-rule"></span></div>
+          <div class="parts-grid">
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-code"/></svg></span><span class="part-name">Python</span></div><div class="part-desc">API tools, provisioning scripts, OAuth automation, test fixtures</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-terminal"/></svg></span><span class="part-name">Bash</span></div><div class="part-desc">Hooks, automation, multi-user VPS tooling</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-check-circle"/></svg></span><span class="part-name">Automated testing</span></div><div class="part-desc">pytest, great_expectations</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-git"/></svg></span><span class="part-name">Git / GitHub</span></div><div class="part-desc">Bare repos over SSH, auto-deploy via post-receive hooks</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-window-code"/></svg></span><span class="part-name">VS Code</span></div><div class="part-desc">Primary code editor</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-rocket"/></svg></span><span class="part-name">Antigravity</span></div><div class="part-desc">Prior IDE, pre-VS Code</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-code"/></svg></span><span class="part-name">HTML/CSS</span></div><div class="part-desc">Custom design systems, sticky nav, callouts</div></div>
+          </div>
+        </div>
+
+        <div class="category reveal cat-pink">
+          <div class="category-head"><span class="category-name">AI &amp; agents</span><span class="category-rule"></span></div>
+          <div class="parts-grid">
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-spark"/></svg></span><span class="part-name">Claude (Anthropic API)</span></div><div class="part-desc">Via n8n and Claude Code CLI</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-nodes"/></svg></span><span class="part-name">LangGraph</span></div><div class="part-desc">Stateful agents, multi-node routing, interrupt handling</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-message-square"/></svg></span><span class="part-name">Prompt engineering</span></div><div class="part-desc">System prompt design</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-list-check"/></svg></span><span class="part-name">Taskmaster AI</span></div><div class="part-desc">PRD parsing, task decomposition, complexity analysis</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-chip"/></svg></span><span class="part-name">Ollama</span></div><div class="part-desc">Self-hosted LLM inference, classify fallback in agents</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-server"/></svg></span><span class="part-name">Flask</span></div><div class="part-desc">Webhook server for GHL and n8n triggers</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-clock"/></svg></span><span class="part-name">APScheduler</span></div><div class="part-desc">Timed job scheduling, 4-hour followups</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-nodes"/></svg></span><span class="part-name">MCP Integration</span></div><div class="part-desc">Airtable, GHL, Figma, and Zapier MCP</div></div>
+          </div>
+        </div>
+
+        <div class="category reveal cat-blue">
+          <div class="category-head"><span class="category-name">Data, knowledge &amp; PM</span><span class="category-rule"></span></div>
+          <div class="parts-grid">
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-table"/></svg></span><span class="part-name">Airtable</span></div><div class="part-desc">Scripting API, AI fields, MCP integration, credit analytics</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-notebook"/></svg></span><span class="part-name">Notion</span></div><div class="part-desc">SOPs, internal knowledge base management</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-list-check"/></svg></span><span class="part-name">Asana</span></div><div class="part-desc">Project tracking, PRD lifecycle, task management via API</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-apps"/></svg></span><span class="part-name">Google Workspace</span></div><div class="part-desc">Docs, sheets, team collaboration</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-mail"/></svg></span><span class="part-name">Microsoft Outlook</span></div><div class="part-desc">Email and calendar management</div></div>
+          </div>
+        </div>
+
+        <div class="category reveal cat-green">
+          <div class="category-head"><span class="category-name">Infrastructure</span><span class="category-rule"></span></div>
+          <div class="parts-grid">
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-server"/></svg></span><span class="part-name">Hostinger VPS</span></div><div class="part-desc">Shared multi-user Linux server environment</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-lock"/></svg></span><span class="part-name">Tailscale</span></div><div class="part-desc">Private VPN mesh networking</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-kanban"/></svg></span><span class="part-name">FigJam</span></div><div class="part-desc">Flow diagrams via Figma MCP, 100+ node boards</div></div>
+          </div>
+        </div>
+
+        <div class="category reveal cat-rust">
+          <div class="category-head"><span class="category-name">Communications &amp; productivity</span><span class="category-rule"></span></div>
+          <div class="parts-grid">
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-message"/></svg></span><span class="part-name">Slack</span></div><div class="part-desc">Team messaging and alert routing</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-video"/></svg></span><span class="part-name">Zoom</span></div><div class="part-desc">Client and team calls</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-play-circle"/></svg></span><span class="part-name">Loom</span></div><div class="part-desc">Async video walkthroughs</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-browser"/></svg></span><span class="part-name">Wix</span></div><div class="part-desc">Client site builds</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-globe"/></svg></span><span class="part-name">GoDaddy</span></div><div class="part-desc">Domain and hosting management</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Career</p>
+          <h2 class="reveal">Experience</h2>
+          <p class="reveal">Every role, in order.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item current reveal cat-gold">
+            <div class="role-card">
+              <div class="role-icon"><svg><use href="#i-spark"/></svg></div>
+              <span class="current-badge">Current</span>
+              <h3 class="role-title">CRM and AI Automation Engineer</h3>
+              <p class="role-meta">BPC Collective — Philippines (Remote) · Jan 2026 – Present</p>
+              <ul class="role-bullets">
+                <li>Built and maintain 38+ automated workflows connecting GoHighLevel, QuickBooks Online, and DisputeFox so data moves between all three systems without manual entry.</li>
+                <li>Designed three client pipelines — Lead, Credit Repair, and Business Funding — with 23+ stages that move clients automatically based on their actions, payments, and status.</li>
+                <li>Built the Social Entry Gate — a full multi-system AI agent using LangGraph (stateful graph with interrupt nodes), Flask webhook server, Ollama LLM for message classification, APScheduler for timed followups, Airtable for DM copy and conversation logging, and GHL for contact updates and pipeline routing.</li>
+                <li>Set up real-time payment detection so a QuickBooks transaction updates the client's CRM record within seconds.</li>
+                <li>Built an automated testing system that verifies core workflows before any change goes live.</li>
+                <li>Manage the team's Airtable databases, Notion documentation, and Asana project tracking across multiple active projects.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal cat-pink">
+            <div class="role-card">
+              <div class="role-icon"><svg><use href="#i-video"/></svg></div>
+              <h3 class="role-title">Social Media Manager — TikTok Affiliate</h3>
+              <p class="role-meta">Freelance · Jan 2025 – Oct 2025</p>
+              <ul class="role-bullets">
+                <li>Managed TikTok affiliate accounts and grew the follower base through organic and paid strategies.</li>
+                <li>Built and managed a community of affiliates, keeping participation and lead tracking active.</li>
+                <li>Integrated TikTok campaigns with landing pages and GoHighLevel funnels for conversions.</li>
+                <li>Monitored analytics to optimize content strategy and performance.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal cat-teal">
+            <div class="role-card">
+              <div class="role-icon"><svg><use href="#i-kanban"/></svg></div>
+              <h3 class="role-title">GoHighLevel Funnel Builder and Automation Specialist</h3>
+              <p class="role-meta">Freelance · Dec 2024 – Oct 2025</p>
+              <ul class="role-bullets">
+                <li>Designed and built complete marketing funnels — landing pages, pipelines, and automations — in GoHighLevel.</li>
+                <li>Developed appointment booking systems, lead capture workflows, and CRM tagging strategies for client accounts.</li>
+                <li>Integrated Google Calendar, Office 365, and Stripe for scheduling and payment processing.</li>
+                <li>Migrated client websites from WordPress to GoHighLevel while preserving all automations.</li>
+                <li>Optimized landing pages for conversion and mobile responsiveness.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Certified</p>
+          <h2 class="reveal">Certifications</h2>
+          <p class="reveal">Stamped and dated, 2026.</p>
+        </div>
+
+        <div class="stamp-grid">
+          <div class="stamp cat-gold reveal">
+            <div class="stamp-count"><span class="stat-num" data-target="5" data-suffix="">0</span> credentials</div>
+            <div class="stamp-badge">Anthropic<br>Academy</div>
+            <div class="stamp-body">
+              <h3>Anthropic Academy</h3>
+              <span class="stamp-date">Completed March – July 2026</span>
+              <ul class="stamp-list">
+                <li>AI Fluency: Framework &amp; Foundations</li>
+                <li>Claude 101</li>
+                <li>Claude Code in Action</li>
+                <li>Introduction to Claude Cowork</li>
+                <li>Building with the Claude API</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="stamp cat-violet reveal" style="transition-delay:.05s">
+            <div class="stamp-count"><span class="stat-num" data-target="4" data-suffix="">0</span> credentials</div>
+            <div class="stamp-badge">Notion<br>Academy</div>
+            <div class="stamp-body">
+              <h3>Notion Academy</h3>
+              <span class="stamp-date">Completed May 2026</span>
+              <ul class="stamp-list">
+                <li>Notion Essentials Badge</li>
+                <li>Notion Workflows Badge</li>
+                <li>Notion Advanced Badge</li>
+                <li>Notion AI Quiz</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="stamp cat-blue reveal" style="transition-delay:.1s">
+            <div class="stamp-count"><span class="stat-num" data-target="6" data-suffix="">0</span> credentials</div>
+            <div class="stamp-badge">GitHub /<br>MS Learn</div>
+            <div class="stamp-body">
+              <h3>GitHub / Microsoft Learn</h3>
+              <span class="stamp-date">Completed May 2026</span>
+              <ul class="stamp-list">
+                <li>Introduction to Git</li>
+                <li>Introduction to GitHub</li>
+                <li>Search and organize repository history by using GitHub</li>
+                <li>Maintain a secure repository by using GitHub best practices</li>
+                <li>Contribute to an open-source project on GitHub</li>
+                <li>Manage your work with GitHub Projects</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="stamp cat-green reveal" style="transition-delay:.15s">
+            <div class="stamp-count"><span class="stat-num" data-target="6" data-suffix="">0</span> credentials</div>
+            <div class="stamp-badge">Coursera<br>2026</div>
+            <div class="stamp-body">
+              <h3>Coursera</h3>
+              <span class="stamp-date">Completed 2026</span>
+              <ul class="stamp-list">
+                <li>Google AI Essentials — Introduction to AI</li>
+                <li>Google AI Essentials — Maximize Productivity With AI Tools</li>
+                <li>Google AI Essentials — Discover the Art of Prompting</li>
+                <li>Google AI Essentials — Use AI Responsibly</li>
+                <li>Google AI Essentials — Stay Ahead of the AI Curve</li>
+                <li>GoHighLevel for Beginners: Voice AI Automated Appointments</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section" id="education" style="padding-top:0;">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Education</p>
+        </div>
+        <div class="education-card reveal">
+          <div class="education-icon"><svg><use href="#i-graduation"/></svg></div>
+          <div class="education-info">
+            <h3>Philippine Merchant Marine School (PMMS)</h3>
+            <p class="meta">Bachelor of Science in Marine Engineering (BS Mare)</p>
+          </div>
+          <span class="years">2020 – 2023</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow reveal">Post /contact</p>
+          <h2 class="reveal" style="margin-top:14px; font-size:clamp(1.9rem,3.4vw,2.6rem);">Let's build something</h2>
+          <p class="reveal" style="margin-top:18px; color:var(--text-soft); font-size:16px; max-width:44ch;">
+            Have a system that needs an architect? I'm open to automation, CRM, and AI agent work.
+          </p>
+          <div class="contact-actions reveal">
+            <a class="btn btn-primary" href="mailto:carljeffbalderas31@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" width="15" height="15"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
+              Email me
+            </a>
+            <a class="btn btn-secondary" href="tel:+639621306039">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" width="15" height="15"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 12l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
+              Call
+            </a>
+          </div>
+          <p class="reply-note reveal">Usually replies within 24 hours</p>
+        </div>
+
+        <div class="console reveal cat-gold">
+          <div class="console-dots"><span></span><span></span><span></span></div>
+          <div><span class="k">"status"</span>: <span class="dot" style="display:inline-block; width:6px; height:6px; margin:0 4px 1px 0; border-radius:50%; background:var(--accent); animation:blink 1.8s ease-in-out infinite;"></span><span class="v">"available"</span>,</div>
+          <div><span class="k">"location"</span>: <span class="v">"Philippines (Remote)"</span>,</div>
+          <div><span class="k">"local_time"</span>: <span class="v" id="localTime">"--:--"</span>,</div>
+          <div><span class="k">"open_to"</span>: <span class="v">["automation", "CRM", "AI agents"]</span>,</div>
+          <div><span class="k">"email"</span>: <a class="v copy-target" href="mailto:carljeffbalderas31@gmail.com" data-copy="carljeffbalderas31@gmail.com">"carljeffbalderas31@gmail.com"<span class="copy-icon"><svg><use href="#i-copy"/></svg></span></a>,</div>
+          <div><span class="k">"phone"</span>: <a class="v copy-target" href="tel:+639621306039" data-copy="+63 962 130 6039">"+63 962 130 6039"<span class="copy-icon"><svg><use href="#i-copy"/></svg></span></a></div>
+          <div class="console-cursor">_</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top-row">
+      <a href="#hero" class="footer-brand">
+        <span class="mark">CJFB</span>
+        <span class="tag">Automation Architect</span>
+      </a>
+      <nav class="footer-links">
+        <a href="#systems">Systems</a>
+        <a href="#stack">Stack</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#hero" class="footer-back">Back to top <span class="arrow">↑</span></a>
+    </div>
+    <div class="container footer-bottom-row">
+      <span>© 2026 Carl Jeff Falcon Balderas — Philippines</span>
+      <span>// EOF</span>
+    </div>
+  </footer>
+
+<script>
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // header
+  const header = document.getElementById('siteHeader');
+
+  let scrollTicking = false;
+  window.addEventListener('scroll', () => {
+    if (scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(() => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+      scrollTicking = false;
+    });
+  }, { passive:true });
+
+  // scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if (reduceMotion) {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.12, rootMargin:'0px 0px -40px 0px' });
+    revealEls.forEach(el => io.observe(el));
+  }
+
+  // animated count-up stats
+  function animateCount(el){
+    const target = parseInt(el.dataset.target, 10);
+    const suffix = el.dataset.suffix || '';
+    if (reduceMotion) { el.textContent = target + suffix; return; }
+    const dur = 1200;
+    const start = performance.now();
+    function step(now){
+      const p = Math.min((now - start) / dur, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(eased * target) + suffix;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  const statEls = document.querySelectorAll('.stat-num');
+  const statIO = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCount(entry.target);
+        statIO.unobserve(entry.target);
+      }
+    });
+  }, { threshold:0.4 });
+  statEls.forEach(el => statIO.observe(el));
+
+  // subtle parallax on hero pipeline panel
+  const panel = document.getElementById('pipelinePanel');
+  const hero = document.getElementById('hero');
+  if (!reduceMotion && panel && matchMedia('(hover:hover)').matches) {
+    let raf = null;
+    hero.addEventListener('mousemove', (e) => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        const r = hero.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        panel.style.transform = `translate(${x * 10}px, ${y * 10}px)`;
+        raf = null;
+      });
+    });
+    hero.addEventListener('mouseleave', () => { panel.style.transform = 'translate(0,0)'; });
+  }
+
+  // live Philippines clock
+  const localTimeEl = document.getElementById('localTime');
+  if (localTimeEl) {
+    const fmt = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'Asia/Manila', hour: '2-digit', minute: '2-digit', hour12: true
+    });
+    function updateClock(){
+      localTimeEl.textContent = '"' + fmt.format(new Date()) + ' PHT"';
+    }
+    updateClock();
+    setInterval(updateClock, 15000);
+  }
+
+  // scrollspy nav
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const spySections = ['systems','stack','experience','certifications','contact']
+    .map(id => document.getElementById(id))
+    .filter(Boolean);
+  if (navLinks.length && spySections.length) {
+    const spyIO = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    spySections.forEach(sec => spyIO.observe(sec));
+  }
+
+  // click-to-copy on email/phone
+  document.querySelectorAll('.copy-target').forEach(el => {
+    el.addEventListener('click', () => {
+      const value = el.dataset.copy;
+      if (!value || !navigator.clipboard) return;
+      navigator.clipboard.writeText(value).then(() => {
+        el.classList.add('copied');
+        clearTimeout(el._copyTimeout);
+        el._copyTimeout = setTimeout(() => el.classList.remove('copied'), 1600);
+      }).catch(() => {});
+    });
+  });
+
+  // smooth scroll offset for fixed header
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      const target = document.querySelector(id);
+      if (!target) return;
+      e.preventDefault();
+      const y = target.getBoundingClientRect().top + window.scrollY - 76;
+      window.scrollTo({ top:y, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>
