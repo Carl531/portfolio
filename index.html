@@ -403,6 +403,22 @@
     font-family:var(--font-mono); font-size:11px; color:var(--text-mute);
   }
 
+  /* ---------- case study ---------- */
+  .case-grid{ display:grid; grid-template-columns:1.15fr .85fr; gap:32px; align-items:start; }
+  .case-story{ display:flex; flex-direction:column; gap:16px; }
+  .case-step{ background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--accent); border-radius:12px; padding:20px 22px; }
+  .case-step-label{ font-family:var(--font-mono); font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+  .case-step p{ margin:8px 0 0; color:var(--text-soft); font-size:15px; }
+  .case-link{ font-family:var(--font-mono); font-size:12.5px; color:var(--wing-light); text-decoration:none; align-self:flex-start; }
+  .case-link:hover{ color:var(--gold); }
+  .case-shot{ margin:0; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:10px; }
+  .case-shot img{ width:100%; height:auto; border-radius:8px; }
+  .case-shot figcaption{ font-family:var(--font-mono); font-size:11.5px; color:var(--text-mute); margin:10px 4px 2px; line-height:1.5; }
+  .case-gallery{ display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:32px; align-items:start; }
+  @media (max-width:860px){ .case-grid, .case-gallery{ grid-template-columns:1fr; } }
+  .also-used{ margin-top:28px; font-size:14.5px; color:var(--text-soft); line-height:1.8; }
+  .also-label{ font-family:var(--font-mono); font-size:11.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--wing); margin-right:12px; }
+
   @media (max-width:600px){
     .section{ padding:84px 0; }
     .stat-grid, .contact-grid{ gap:12px; }
@@ -594,6 +610,7 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
       <nav class="nav-links" id="siteNav">
         <a href="#systems">Systems</a>
+        <a href="#work">Work</a>
         <a href="#stack">Stack</a>
         <a href="#experience">Experience</a>
         <a href="#certifications">Certifications</a>
@@ -614,17 +631,13 @@
               <span>CRM and AI Automation Engineer</span><span>—</span><span>GoHighLevel</span><span>·</span><span>n8n</span><span>·</span><span>Zapier</span><span>·</span><span>Make.com</span>
             </p>
             <p class="hero-blurb hero-anim" style="animation-delay:.35s">
-              I build CRMs, funnels, and automated workflows for businesses, with almost 2 years of experience. I focus on making repetitive work run on its own and leaving clear documentation so others can pick it up.
+              I connect your CRM to the rest of your tools so leads, billing, and follow-ups run on their own. I build in GoHighLevel, n8n, Zapier, and Make, and leave clear documentation so your team can run it after I'm done.
             </p>
 
             <div class="hero-meta hero-anim" style="animation-delay:.5s">
               <a class="chip copy-target" href="mailto:carljeffbalderas31@gmail.com" data-copy="carljeffbalderas31@gmail.com">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
                 carljeffbalderas31@gmail.com
-              </a>
-              <a class="chip copy-target" href="tel:+639621306039" data-copy="+63 962 130 6039">
-                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 12l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
-                +63 962 130 6039
               </a>
               <a class="chip" href="https://www.linkedin.com/in/carl-jeff-falcon-balderas/" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.01M12 17v-6M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg>
@@ -637,9 +650,9 @@
             </div>
 
             <div class="hero-cta hero-anim" style="animation-delay:.65s">
-              <a class="btn btn-primary" href="#stack">See the stack ↓</a>
+              <a class="btn btn-primary" href="#contact">Get in touch</a>
+              <a class="btn btn-secondary" href="#work">See my work ↓</a>
               <a class="btn btn-secondary" href="Carl_Balderas_CV.pdf" download>Download CV</a>
-              <a class="btn btn-secondary" href="#contact">Get in touch</a>
             </div>
           </div>
 
@@ -753,9 +766,58 @@
           </div>
           <div class="stat-card cat-pink reveal" style="transition-delay:.1s">
             <div class="stat-icon"><svg><use href="#i-spark"/></svg></div>
-            <div class="stat-num" data-target="2" data-suffix="">0</div>
-            <div class="stat-label">Years of CRM and automation experience (almost)</div>
+            <div class="stat-num">Since 2024</div>
+            <div class="stat-label">Building CRM funnels, pipelines, and automations for businesses</div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CASE STUDY ================= -->
+    <section class="section" id="work" style="padding-top:0;">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Case study</p>
+          <h2 class="reveal">Automating intake and billing at Bridgepoint</h2>
+          <p class="reveal">Bridgepoint Business Collective, a US credit repair and business funding company · Jan – Jul 2026</p>
+        </div>
+
+        <div class="case-grid">
+          <div class="case-story reveal">
+            <div class="case-step cat-rust">
+              <span class="case-step-label">The problem</span>
+              <p>Leads came in from web forms, Instagram, and Facebook, while billing and credit report updates lived in QuickBooks Online and DisputeFox. The team was copying the same data between systems by hand.</p>
+            </div>
+            <div class="case-step cat-teal">
+              <span class="case-step-label">What I built</span>
+              <p>GoHighLevel and n8n workflows, organized by funnel stage, that route each lead into the right pipeline, keep payments and invoices in sync with QuickBooks, and push client status and credit report changes between GHL and DisputeFox. I also built the HTML intake forms, with separate SMS consent for A2P 10DLC compliance.</p>
+            </div>
+            <div class="case-step cat-gold">
+              <span class="case-step-label">The result</span>
+              <p>Lead intake, billing updates, and client status changes run automatically across the three systems instead of through manual data entry, with Slack alerts when the team needs to act.</p>
+            </div>
+            <a class="case-link" href="https://bridgepointbusinesscollective.com/" target="_blank" rel="noopener">Company site: bridgepointbusinesscollective.com ↗</a>
+          </div>
+
+          <figure class="case-shot reveal">
+            <img src="images/bpc-workflow-folders.jpg" width="467" height="545" loading="lazy" alt="GoHighLevel workflow folders: social entry gate, DisputeFox, appointment set, credit repair, nurture campaign, GHL to QBO, and lead scoring">
+            <figcaption>Active workflows, grouped by funnel stage</figcaption>
+          </figure>
+        </div>
+
+        <div class="case-gallery">
+          <figure class="case-shot reveal">
+            <img src="images/bpc-form.jpg" width="840" height="825" loading="lazy" alt="Strategy assessment intake form with name, email, phone, and business ownership fields">
+            <figcaption>HTML intake form that feeds the GHL pipeline</figcaption>
+          </figure>
+          <figure class="case-shot reveal" style="transition-delay:.05s">
+            <img src="images/bpc-form-consent.jpg" width="755" height="430" loading="lazy" alt="Separate checkboxes for transactional and marketing SMS consent">
+            <figcaption>Separate transactional and marketing SMS consent (A2P 10DLC)</figcaption>
+          </figure>
+          <figure class="case-shot reveal" style="transition-delay:.1s">
+            <img src="images/bpc-website.jpg" width="1100" height="705" loading="lazy" alt="Bridgepoint Business Collective homepage">
+            <figcaption>The company site the funnels sit behind</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -766,7 +828,7 @@
         <div class="section-head">
           <p class="eyebrow reveal">Toolkit</p>
           <h2 class="reveal">Tech stack</h2>
-          <p class="reveal">Tools I've worked with, grouped the way I use them.</p>
+          <p class="reveal">The tools I use most, grouped by the job they do.</p>
         </div>
 
         <div class="category reveal cat-gold">
@@ -774,9 +836,7 @@
           <div class="parts-grid">
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-kanban"/></svg></span><span class="part-name">GoHighLevel (GHL)</span></div><div class="part-desc">Funnels, pipelines, automations, tags, custom fields, smart lists</div></div>
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-shield"/></svg></span><span class="part-name">DisputeFox</span></div><div class="part-desc">Credit repair pipeline integration, client sync, billing sync, round management</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-nodes"/></svg></span><span class="part-name">GHL workflow design</span></div><div class="part-desc">Lead routing, team alerts, billing updates, client status changes</div></div>
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-message"/></svg></span><span class="part-name">Social lead entry automation</span></div><div class="part-desc">Instagram DM, Facebook and Instagram comments</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-tag"/></svg></span><span class="part-name">Contact tagging strategy</span></div><div class="part-desc">Tag registry management across pipelines</div></div>
           </div>
         </div>
 
@@ -797,13 +857,8 @@
           <div class="category-head"><span class="category-name">Development &amp; scripting</span><span class="category-rule"></span></div>
           <div class="parts-grid">
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-code"/></svg></span><span class="part-name">Python</span></div><div class="part-desc">API tools, provisioning scripts, OAuth automation, test fixtures</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-terminal"/></svg></span><span class="part-name">Bash</span></div><div class="part-desc">Hooks, automation, multi-user VPS tooling</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-check-circle"/></svg></span><span class="part-name">Workflow testing</span></div><div class="part-desc">End-to-end testing and fixes before release</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-git"/></svg></span><span class="part-name">GitHub</span></div><div class="part-desc">Version control, repository management</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-window-code"/></svg></span><span class="part-name">VS Code</span></div><div class="part-desc">Primary code editor</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-server"/></svg></span><span class="part-name">Flask &amp; APScheduler</span></div><div class="part-desc">Python services and scheduled jobs</div></div>
+            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-terminal"/></svg></span><span class="part-name">Bash &amp; Linux VPS</span></div><div class="part-desc">Setup, auditing, and test-data scripts over SSH</div></div>
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-browser"/></svg></span><span class="part-name">HTML / CSS</span></div><div class="part-desc">Intake forms and web pages</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-table"/></svg></span><span class="part-name">Prometheus &amp; Grafana</span></div><div class="part-desc">Metrics and dashboards</div></div>
           </div>
         </div>
 
@@ -812,49 +867,13 @@
           <div class="parts-grid">
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-spark"/></svg></span><span class="part-name">Claude (Anthropic API)</span></div><div class="part-desc">Via n8n and Claude Code CLI</div></div>
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-nodes"/></svg></span><span class="part-name">LangGraph</span></div><div class="part-desc">ReAct agent design, guardrail architecture</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-message-square"/></svg></span><span class="part-name">Prompt engineering</span></div><div class="part-desc">System prompt design</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-list-check"/></svg></span><span class="part-name">Taskmaster AI</span></div><div class="part-desc">PRD parsing, task decomposition, complexity analysis</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-nodes"/></svg></span><span class="part-name">Langflow</span></div><div class="part-desc">AI agent framework</div></div>
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-bolt"/></svg></span><span class="part-name">Model Context Protocol (MCP)</span></div><div class="part-desc">Connects AI to other tools</div></div>
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-server"/></svg></span><span class="part-name">Ollama</span></div><div class="part-desc">Runs language models locally</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-spark"/></svg></span><span class="part-name">Hermes</span></div><div class="part-desc">AI agent</div></div>
             <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-message"/></svg></span><span class="part-name">Voice AI</span></div><div class="part-desc">Automated appointment booking</div></div>
           </div>
         </div>
 
-        <div class="category reveal cat-blue">
-          <div class="category-head"><span class="category-name">Data, knowledge &amp; PM</span><span class="category-rule"></span></div>
-          <div class="parts-grid">
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-table"/></svg></span><span class="part-name">Airtable</span></div><div class="part-desc">Relational data modeling, product and vendor catalogs</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-notebook"/></svg></span><span class="part-name">Notion</span></div><div class="part-desc">SOPs, internal knowledge base management</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-list-check"/></svg></span><span class="part-name">Asana</span></div><div class="part-desc">Project tracking, PRD lifecycle, task management via API</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-apps"/></svg></span><span class="part-name">Google Workspace</span></div><div class="part-desc">Docs, sheets, team collaboration</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-mail"/></svg></span><span class="part-name">Microsoft Outlook</span></div><div class="part-desc">Email and calendar management</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-notebook"/></svg></span><span class="part-name">Obsidian</span></div><div class="part-desc">Markdown notes</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-apps"/></svg></span><span class="part-name">Figma &amp; FigJam</span></div><div class="part-desc">Design and diagramming</div></div>
-          </div>
-        </div>
-
-        <div class="category reveal cat-green">
-          <div class="category-head"><span class="category-name">Infrastructure</span><span class="category-rule"></span></div>
-          <div class="parts-grid">
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-server"/></svg></span><span class="part-name">Hostinger VPS</span></div><div class="part-desc">Shared multi-user Linux server, managed over SSH</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-lock"/></svg></span><span class="part-name">Tailscale</span></div><div class="part-desc">Private VPN mesh networking</div></div>
-          </div>
-        </div>
-
-        <div class="category reveal cat-rust">
-          <div class="category-head"><span class="category-name">Websites, social &amp; communication</span><span class="category-rule"></span></div>
-          <div class="parts-grid">
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-message"/></svg></span><span class="part-name">Slack</span></div><div class="part-desc">Team messaging and alert routing</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-video"/></svg></span><span class="part-name">Zoom</span></div><div class="part-desc">Client and team calls</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-play-circle"/></svg></span><span class="part-name">Loom</span></div><div class="part-desc">Async video walkthroughs</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-browser"/></svg></span><span class="part-name">Wix</span></div><div class="part-desc">Client site builds</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-globe"/></svg></span><span class="part-name">GoDaddy</span></div><div class="part-desc">Domain and hosting management</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-window-code"/></svg></span><span class="part-name">Webflow</span></div><div class="part-desc">Website builds</div></div>
-            <div class="part"><div class="part-row"><span class="part-icon"><svg><use href="#i-play-circle"/></svg></span><span class="part-name">Blotato &amp; Metricool</span></div><div class="part-desc">Content scheduling and analytics</div></div>
-          </div>
-        </div>
+        <p class="also-used reveal"><span class="also-label">Also used</span>Airtable · Notion · Asana · Google Workspace · Slack · Loom · GitHub · Flask · Prometheus &amp; Grafana · Langflow · Taskmaster AI · Tailscale · Webflow · Wix · Figma · Metricool</p>
       </div>
     </section>
 
@@ -921,8 +940,7 @@
               <h3 class="role-title">Social Media Manager — TikTok Affiliate</h3>
               <p class="role-meta">Freelance · Jan 2025 – Oct 2025</p>
               <ul class="role-bullets">
-                <li>Managed TikTok affiliate accounts and content calendars, and grew followers organically and with paid promotion.</li>
-                <li>Built an affiliate community, tracked leads through GHL funnels, and used analytics to improve campaigns.</li>
+                <li>Ran TikTok affiliate accounts and tracked the leads they brought in through GHL funnels.</li>
               </ul>
             </div>
           </div>
@@ -1039,10 +1057,6 @@
               <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" width="15" height="15"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
               Email me
             </a>
-            <a class="btn btn-secondary" href="tel:+639621306039">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" width="15" height="15"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 12l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>
-              Call
-            </a>
           </div>
           <p class="reply-note reveal">Usually replies within 24 hours</p>
         </div>
@@ -1054,7 +1068,6 @@
           <div><span class="k">"local_time"</span>: <span class="v" id="localTime">"--:--"</span>,</div>
           <div><span class="k">"open_to"</span>: <span class="v">["automation", "CRM", "AI agents"]</span>,</div>
           <div><span class="k">"email"</span>: <a class="v copy-target" href="mailto:carljeffbalderas31@gmail.com" data-copy="carljeffbalderas31@gmail.com">"carljeffbalderas31@gmail.com"<span class="copy-icon"><svg><use href="#i-copy"/></svg></span></a>,</div>
-          <div><span class="k">"phone"</span>: <a class="v copy-target" href="tel:+639621306039" data-copy="+63 962 130 6039">"+63 962 130 6039"<span class="copy-icon"><svg><use href="#i-copy"/></svg></span></a>,</div>
           <div><span class="k">"linkedin"</span>: <a class="v" href="https://www.linkedin.com/in/carl-jeff-falcon-balderas/" target="_blank" rel="noopener">"carl-jeff-falcon-balderas"</a></div>
           <div class="console-cursor">_</div>
         </div>
@@ -1071,6 +1084,7 @@
       </a>
       <nav class="footer-links">
         <a href="#systems">Systems</a>
+        <a href="#work">Work</a>
         <a href="#stack">Stack</a>
         <a href="#experience">Experience</a>
         <a href="#certifications">Certifications</a>
@@ -1143,7 +1157,7 @@
     }
     requestAnimationFrame(step);
   }
-  const statEls = document.querySelectorAll('.stat-num');
+  const statEls = document.querySelectorAll('.stat-num[data-target]');
   const statIO = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
